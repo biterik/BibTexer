@@ -7,25 +7,25 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-15T23:06:36Z",
-  "date": "2026-12-15",
+  "collected_at": "2026-12-16T14:23:49Z",
+  "date": "2026-12-16",
   "derived": {
-    "clones_last_30d": 254,
-    "clones_last_7d": 42,
+    "clones_last_30d": 259,
+    "clones_last_7d": 46,
     "downloads_gained_30d": 5,
     "downloads_total": 22,
     "funnel_30d": {
       "downloads_gained": 5,
       "stars_gained": 0,
-      "unique_cloners": 174,
+      "unique_cloners": 177,
       "unique_visitors": 4
     },
-    "history_days": 176,
+    "history_days": 177,
     "per_30d": {
-      "clones": 205.5,
-      "downloads_gained": 2.1,
+      "clones": 205.7,
+      "downloads_gained": 2.0,
       "stars_gained": 0.2,
-      "unique_cloners": 149.3,
+      "unique_cloners": 149.5,
       "unique_visitors": 3.8,
       "views": 5.3
     },
@@ -40,35 +40,35 @@
     "stars_gained_7d": 0,
     "stars_now": 1,
     "totals": {
-      "clones": 1199,
+      "clones": 1207,
       "downloads_gained": 12,
       "stars_gained": 1,
-      "unique_cloners": 871,
+      "unique_cloners": 877,
       "unique_visitors": 22,
       "views": 31
     },
-    "tracking_days": 175,
+    "tracking_days": 176,
     "tracking_since": "2026-06-24",
     "views_last_30d": 6,
     "views_last_7d": 0,
     "views_prev_7d": 0,
     "windows": {
       "30d": {
-        "clones": 254,
+        "clones": 259,
         "downloads_gained": 5,
         "stars_gained": 0,
         "unique_visitors": 4,
         "views": 6
       },
       "365d": {
-        "clones": 1199,
+        "clones": 1207,
         "downloads_gained": 12,
         "stars_gained": 1,
         "unique_visitors": 22,
         "views": 31
       },
       "90d": {
-        "clones": 796,
+        "clones": 801,
         "downloads_gained": 9,
         "stars_gained": 0,
         "unique_visitors": 14,
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-14T19:15:54Z",
-    "size_kb": 284
+    "pushed_at": "2026-12-15T23:06:40Z",
+    "size_kb": 285
   },
   "popularity": {
     "forks": 0,
@@ -145,14 +145,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-11-30": {
-        "count": 16,
-        "uniques": 11
-      },
-      "2026-12-01": {
-        "count": 2,
-        "uniques": 2
-      },
       "2026-12-02": {
         "count": 12,
         "uniques": 7
@@ -200,19 +192,19 @@
       "2026-12-13": {
         "count": 15,
         "uniques": 10
+      },
+      "2026-12-14": {
+        "count": 6,
+        "uniques": 4
+      },
+      "2026-12-15": {
+        "count": 2,
+        "uniques": 2
       }
     },
     "paths": [],
     "referrers": [],
     "views": {
-      "2026-11-30": {
-        "count": 0,
-        "uniques": 0
-      },
-      "2026-12-01": {
-        "count": 0,
-        "uniques": 0
-      },
       "2026-12-02": {
         "count": 0,
         "uniques": 0
@@ -258,6 +250,14 @@
         "uniques": 0
       },
       "2026-12-13": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-14": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-15": {
         "count": 0,
         "uniques": 0
       }
