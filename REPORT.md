@@ -1,12 +1,12 @@
 # biterik/BibTexer — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FBibTexer%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FBibTexer%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-29T10:58:44Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-30T10:45:53Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2026-01-15 |
-| Tracked by repo-vitals since | 2026-06-24 (189 days)³ |
+| Tracked by repo-vitals since | 2026-06-24 (190 days)³ |
 
 
 ## Summary
@@ -15,22 +15,22 @@ _Updated 2026-12-29T10:58:44Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 |---|---:|---:|---:|
 | Views | 1 | 18 | 32 |
 | Unique visitors¹ | 1 | 13 | 23 |
-| Clones | 235 | 760 | 1311 |
+| Clones | 226 | 763 | 1318 |
 | Stars gained | 0 | 0 | 1 |
-| Release downloads gained | 5 | 8 | 12 |
+| Release downloads gained | 4 | 8 | 12 |
 
 ¹ sum of daily unique counts — an upper bound on true period uniques.
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-06-24 (189 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-06-24 (190 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
 | Views | 32 | 5.1 |
-| Unique visitors¹ | 23 | 3.7 |
-| Clones | 1311 | 208.1 |
-| Unique cloners¹ | 953 | 151.3 |
+| Unique visitors¹ | 23 | 3.6 |
+| Clones | 1318 | 208.1 |
+| Unique cloners¹ | 959 | 151.4 |
 | Stars gained | 1 | 0.2 |
 | Release downloads gained | 12 | 1.9 |
 
@@ -39,14 +39,14 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁·  (1 total)
-clones ▅▁▄▁▅▁█▂▁▂▅▂▂▅▂▁▁▅▂▂▂▅▂▄▁▅▂▅▄·  (235 total)
+views  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁·  (1 total)
+clones ▁▄▁▅▁█▂▁▂▅▂▂▅▂▁▁▅▂▂▂▅▂▄▁▅▂▅▄▃·  (226 total)
 ```
 
 ('·' = day without data)
 
 Stars: **1** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 1 unique visitors → 161 unique cloners → 0 stars gained → 5 downloads gained
+**Conversion funnel (30 d):** 1 unique visitors → 156 unique cloners → 0 stars gained → 4 downloads gained
 
 ## Where visitors come from (14-day window)
 
@@ -65,7 +65,7 @@ Stars: **1** (+0 in 30 d, +0 in 7 d)
 
 Total release downloads: **22** — GitHub's lifetime
 counter, which starts at each release's publication, not at the tracking start
-date above (+5 in 30 d).
+date above (+4 in 30 d).
 
 ## Activity (last 30 days)
 
@@ -87,7 +87,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-BibTexer-2026-12-29.md](reports/biterik-BibTexer-2026-12-29.md)
+[reports/biterik-BibTexer-2026-12-30.md](reports/biterik-BibTexer-2026-12-30.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
